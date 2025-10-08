@@ -1,2 +1,4 @@
 # Data-Visualisation-Project
-This project focuses on using data visualization for business intelligence. The first part targets shareholders with high-level company insights. The second part analyzes personnel performance, demographics, and compensation. The final section explains the storytelling approach behind the visualizations for clear and effective communication.
+“This project was originally created as part of my coursework at the University of Leeds.
+The content here reflects my own original work.
+Assessment briefs and university-owned materials are not included.”
